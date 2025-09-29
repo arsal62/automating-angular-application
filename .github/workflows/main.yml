@@ -8,16 +8,16 @@ jobs:
   automate-angular-application:
              runs-on: ubuntu-latest
 
-            steps: 
-             - uses: actions/checkout@v5.0.0
-             - name: nodejs
-               uses: actions/setup-node@v5.0.0
-               with: 
-                 node-version: 22.x
-              - name: install dependencies
-                run: npm install
-              - name: build angular app 
-                run: npm run build
+             steps: 
+               - uses: actions/checkout@v5.0.0
+               - name: nodejs
+                 uses: actions/setup-node@v5.0.0
+                 with: 
+                   node-version: 22.x
+                - name: install dependencies
+                  run: npm install
+                - name: build angular app 
+                  run: npm run build
                 
    
     
